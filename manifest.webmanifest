@@ -1,0 +1,16 @@
+{
+ "id": "./",
+ "lang": "zh-CN",
+ "name": "STRATA 云隙",
+ "short_name": "STRATA",
+ "scope": "./",
+ "start_url": "./",
+ "display": "standalone",
+ "orientation": "landscape",
+ "theme_color": "#101b2b",
+ "background_color": "#101b2b",
+ "icons": [
+  {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+  {"src":"icon-512.png","sizes":"512x512","type":"image/png"}
+ ]
+}
